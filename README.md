@@ -48,19 +48,19 @@ flowchart LR
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="46" height="46" alt="HTML" title="HTML">&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="46" height="46" alt="CSS" title="CSS">&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="46" height="46" alt="PowerShell" title="PowerShell">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="46" height="46" alt="Bash" title="Bash">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/gnubash/4EAA25" width="46" height="46" alt="Bash" title="Bash">&nbsp;&nbsp;
 </p>
 
 ## Runtimes and platforms
 
 <p align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="46" height="46" alt="Node.js" title="Node.js">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" width="46" height="46" alt="Electron" title="Electron">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/electron/9FEAF9" width="46" height="46" alt="Electron" title="Electron">&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="46" height="46" alt="Vite" title="Vite">&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="46" height="46" alt="Cloudflare" title="Cloudflare">&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="46" height="46" alt="SQLite" title="SQLite">&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" width="46" height="46" alt="npm" title="npm">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" width="46" height="46" alt="Gradle" title="Gradle">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/gradle/1BA8CB" width="46" height="46" alt="Gradle" title="Gradle">&nbsp;&nbsp;
 </p>
 
 ## Tools and systems
