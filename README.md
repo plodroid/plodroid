@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/banner.svg" width="100%" alt="plodroid, AI-native developer">
+<img src="./assets/banner-v2.svg" width="100%" alt="plodroid, AI-native developer">
 </p>
 
 ## About

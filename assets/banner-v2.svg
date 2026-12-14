@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="plodroid, AI-native developer">
+  <rect x=".5" y=".5" width="1199" height="239" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="128" font-size="64" font-weight="600" letter-spacing="-1.5" fill="#f0f6fc">plodroid</text>
+    <text x="600" y="176" font-size="22" letter-spacing=".5" fill="#8b949e">AI-native developer</text>
+  </g>
+</svg>
